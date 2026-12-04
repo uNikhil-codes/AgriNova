@@ -1,0 +1,24 @@
+{
+  "name": "agrinova",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "build:pages": "node ../scripts/build-pages.mjs"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "lucide-react": "^0.468.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "recharts": "^3.0.0",
+    "three": "^0.187.0",
+    "vite": "latest"
+  },
+  "devDependencies": {
+    "playwright": "^1.57.0"
+  }
+}

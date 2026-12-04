@@ -1,0 +1,20 @@
+# Deployment template only; no service or bill is created until the owner confirms.
+# A persistent disk requires a paid plan. Review pricing before deploying.
+services:
+  - type: web
+    name: agrinova
+    runtime: docker
+    branch: arena/ef786b85-agrinova
+    dockerfilePath: ./Dockerfile
+    plan: starter
+    region: singapore
+    healthCheckPath: /api/health
+    disk:
+      name: agrinova-data
+      mountPath: /data
+      sizeGB: 1
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_MODEL
+        value: gemini-3.5-flash-lite
