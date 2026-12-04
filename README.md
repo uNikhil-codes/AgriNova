@@ -76,6 +76,7 @@ cd frontend && npm run build
 
 - **61 isolated API checks passed**: ownership, authentication, optional data, photo/soil uploads, batch and Kannada fallbacks, trading, stock, contacts and reports.
 - **32 browser checks passed**: minimal cinematic entry, on-demand WebGL, glass navigation, separate visual guide, language switching, mobile overflow, real signup, multi-photo upload, optional sensors, honest unavailable AI state, listing, CSV download, vendor contact, request acceptance/completion and logout.
+- **20 signed-in layout checks passed**: farmer and vendor home screens at 390, 768, 1024, 1335, 1440 and 1920 px, plus full-width guide, working and account screens. These guard against legacy sidebar gutters, not just horizontal overflow. Run `node tests/browser-layout.mjs` against the same isolated QA services.
 - **9 deployment checks passed**: same-origin static serving, health, authenticated API routing, explicit CORS and no public environment file.
 - Production build passes. Vite reports a size advisory for the lazy-loaded Three.js scene (roughly 136 KB gzipped).
 

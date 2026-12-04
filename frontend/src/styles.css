@@ -512,8 +512,8 @@ input:disabled {
   margin-top: 5px;
 }
 .main-shell {
-  margin-left: 236px;
-  width: calc(100% - 236px);
+  margin-left: 0;
+  width: 100%;
   min-width: 0;
 }
 .topbar {
@@ -2601,8 +2601,8 @@ textarea {
     padding-right: 22px;
   }
   .main-shell {
-    margin-left: 248px;
-    width: calc(100% - 248px);
+    margin-left: 0;
+    width: 100%;
   }
   .nav-item.active:before {
     left: -22px;
@@ -2789,8 +2789,8 @@ textarea {
     padding-right: 13px;
   }
   .main-shell {
-    margin-left: 207px;
-    width: calc(100% - 207px);
+    margin-left: 0;
+    width: 100%;
   }
   .sidebar .logo {
     font-size: 23px;

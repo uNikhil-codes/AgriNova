@@ -46,7 +46,8 @@ a:focus-visible {
     radial-gradient(ellipse at 10% 10%, #fbf8e8, transparent 60%), #f5f5ee;
 }
 .main-shell {
-  margin-left: 0 !important;
+  margin-left: 0;
+  width: 100%;
   min-width: 0;
 }
 .main-shell main,
