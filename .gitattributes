@@ -1,0 +1,4 @@
+# Built Pages files and bundled third-party font notices are generated/vendor assets.
+docs/assets/* linguist-generated=true -whitespace
+docs/fonts/* linguist-vendored=true -whitespace
+frontend/public/fonts/* linguist-vendored=true -whitespace

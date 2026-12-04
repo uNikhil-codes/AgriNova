@@ -1,0 +1,22 @@
+node_modules/
+dist/
+.venv/
+__pycache__/
+*.pyc
+.env
+backend/.env
+backend/*.db
+backend/storage/*
+!backend/storage/.gitkeep
+tests/*-desktop.png
+tests/*-mobile.png
+
+tests/*.db
+tests/browser-photos/
+tests/*.png
+
+# Local browser tooling, QA screenshots and Vite cache
+.arena/
+frontend/.vite/
+*.db-shm
+*.db-wal
